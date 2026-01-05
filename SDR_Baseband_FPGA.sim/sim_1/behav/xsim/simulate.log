@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+Starting QPSK Modulator Test
+Input: 00, I: -23170, Q: -23170
+Input: 01, I: -23170, Q:  23170
+Input: 11, I:  23170, Q:  23170
+Input: 10, I:  23170, Q: -23170
+Test Complete
+$finish called at time : 120 ns : File "C:/Users/param/.Xilinx/SDR_Baseband_FPGA/SDR_Baseband_FPGA.srcs/sim_1/new/qpsk_mod.v" Line 64

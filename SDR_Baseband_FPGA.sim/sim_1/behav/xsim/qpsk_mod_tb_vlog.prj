@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../SDR_Baseband_FPGA.srcs/sources_1/new/qpsk_mod.v" \
+"../../../../SDR_Baseband_FPGA.srcs/sim_1/new/qpsk_mod.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
